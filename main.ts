@@ -11,9 +11,12 @@ import { join } from 'node:path';
 // The entry: Solana's real edge is settlement speed + near-zero fees,
 // pitched through a comparison anyone who has ever paid by card knows.
 // "Settles" is the network's own job; the card-reader image makes the
-// speed concrete for a reader who has never touched crypto.
+// speed concrete for a reader who has never touched crypto. The speed is
+// a hard number — 65,000 transactions a second, Solana's published
+// throughput — not a vague "thousands", and the separator is a plain
+// hyphen: the tie-break counts bytes, and an em-dash would cost 2 extra.
 const ENTRY =
-  'Solana settles your payment before the card reader finishes beeping — thousands a second, for less than a penny.';
+  'Solana settles your payment before the card reader finishes beeping - 65,000 a second, for less than a penny.';
 
 // Guard the gate: the entry must stay inside its character cap and stay
 // a single line, since the judge reads exactly one line. The gate counts

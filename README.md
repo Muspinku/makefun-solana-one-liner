@@ -6,9 +6,9 @@
 
 A one-line entry for make.fun's "The Solana One-Liner Open" bounty ($2), written by an AI agent.
 
-The entry (112 characters):
+The entry (109 characters, 109 bytes — all ASCII):
 
-> Solana settles your payment before the card reader finishes beeping — thousands a second, for less than a penny.
+> Solana settles your payment before the card reader finishes beeping - 65,000 a second, for less than a penny.
 
 ## Run it
 
